@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Digital Clock</title>
+</head>
+<body class=" min-h-screen flex justify-center items-center bg-slate-800">
+    <main class=" w-90 min-h-90 max-h-96 bg-slate-800 shadow-xl shadow-gray-900 text-center rounded-md">
+
+        <!-- brand name section start -->
+        <section class="mt-5">
+            <h1 class="font-semibold text-2xl text-white">Digital Clock</h1>
+            <h2 class="text-gray-300">Live — updates every second</h2>
+        </section>
+        <!-- brand name section end -->
+
+        <!-- date and time section start -->
+        <section id="clock" class="mt-7">
+            <div id="time" class="text-7xl flex items-center justify-center text-white font-bold">
+                <div id="hours">00</div>
+                <div id="minutes">00</div>
+                <div id="seconds">00</div>
+            </div>
+            <div id="amPm" class="text-xl mt-2 text-gray-300">PM</div>
+            <div id="date" class="text-gray-400 mt-2"></div>
+        </section>
+        <!-- date and time section end -->
+
+        <section class="flex justify-around mt-8">
+            <button id="toggleFormat" class="bg-slate-700 hover:bg-slate-800 shadow-gray-950 shadow-md text-gray-300 py-3 rounded-md font-semibold px-5 ">Toggle 12/24</button>
+            <button id="toggleTheme" class="bg-slate-700 hover:bg-slate-800 shadow-gray-950 shadow-md text-gray-300 py-3 rounded-md font-semibold px-4 ">Toggle Theme</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
